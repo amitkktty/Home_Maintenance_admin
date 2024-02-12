@@ -1,0 +1,64 @@
+.virtual-pooja-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .virtual-pooja-item {
+    border: 8px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    max-width: 300px;
+    flex: 0 1 calc(33.33% - 20px);
+  }
+  
+  .virtual-pooja-image {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .virtual-pooja-details {
+    margin-bottom: 10px;
+  }
+  
+  .virtual-pooja-buttons {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .virtual-pooja-buttons button {
+    flex: 1;
+    padding: 10px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .virtual-pooja-buttons button:hover {
+    background-color: #333;
+  }
+  
+  .virtual-pooja-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .virtual-pooja-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    /* Make the card take full height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Push buttons to the bottom */
+  }

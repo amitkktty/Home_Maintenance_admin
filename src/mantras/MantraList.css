@@ -1,0 +1,42 @@
+/* MatraList.css */
+.mantra-list {
+  list-style: none;
+  padding: 0;
+}
+
+.mantra-item {
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mantra-item img {
+  width: 70px;
+  height: auto;
+  margin-right: 20px;
+  border-radius: 5px;
+}
+
+.buttons-container {
+  display: flex;
+}
+
+.buttons-container button {
+  margin-left: 10px;
+}
+.add-supplier .button-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.add-supplier button[type="submit"] {
+  width: 48%;
+}
+
+.add-supplier button[type="button"] {
+  width: 48%;
+  background-color: #000;
+}
