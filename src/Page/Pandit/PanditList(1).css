@@ -1,0 +1,25 @@
+/* PanditList.css */
+
+.pandit-item {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    background-color: #fff; 
+  }
+  
+  .pandit-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px; 
+  }
+  
+  .pandit-details h3 {
+    margin: 0; 
+  }
+  
+  .pandit-details p {
+    margin: 5px 0;
+  }
+  
