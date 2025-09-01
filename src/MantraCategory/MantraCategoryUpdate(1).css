@@ -1,0 +1,40 @@
+/* MantraCategoryUpdate.css */
+
+.mantra-category-update-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .mantra-category-update-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .mantra-category-update-form label {
+    font-weight: bold;
+  }
+  
+  .mantra-category-update-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .mantra-category-update-form button {
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .mantra-category-update-form button:hover {
+    background-color: #0056b3;
+  }
+  

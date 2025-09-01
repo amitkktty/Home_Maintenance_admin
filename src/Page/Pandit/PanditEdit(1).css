@@ -1,0 +1,50 @@
+.add-supplier {
+    width: 50%;
+    margin: 0 auto;
+    text-align: left;
+  }
+  
+  .add-supplier h2 {
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .add-supplier form {
+    margin-bottom: 20px;
+  }
+  
+  .add-supplier input,
+  .add-supplier button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .add-supplier button {
+    background-color: #000;
+    color: #fff;
+  }
+  
+  .add-supplier input[type="file"] {
+    width: calc(100% - 20px);
+    margin-bottom: 10px;
+  }
+  
+  .add-supplier .button-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .add-supplier button[type="submit"] {
+    width: 48%;
+  }
+  
+  .add-supplier button[type="button"] {
+    width: 48%;
+    background-color: #000;
+  }
+  

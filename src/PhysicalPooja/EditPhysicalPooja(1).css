@@ -1,0 +1,44 @@
+/* EditPhysicalPooja.css (or include these styles in your existing CSS file) */
+
+.edit-physical-pooja-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.edit-physical-pooja-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-physical-pooja-form div {
+  margin-bottom: 15px;
+}
+
+.edit-physical-pooja-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.edit-physical-pooja-form input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.edit-physical-pooja-form button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-physical-pooja-form button:hover {
+  background-color: #0056b3;
+}

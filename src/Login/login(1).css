@@ -1,0 +1,58 @@
+.login-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    background-color: #cfbfbf;
+    margin-top: 50vh; 
+    transform: translateY(-50%);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: black;
+}
+
+p {
+    color:#0080ff;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex; 
+    align-items: center;
+}
+
+label {
+    margin-right: 10px;
+    color: #666;
+}
+
+input[type="checkbox"] {
+    margin-right: -51px;
+    margin-left: -51px;
+    height: 19px;
+    width: 135px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+.button {
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+  }
+  
+  .button1 {background-color: #0080ff;} /* Green */
